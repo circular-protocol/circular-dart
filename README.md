@@ -46,9 +46,8 @@ void main() async {
 
 ## Docs
 
-Take a look at the [documentation](https://circular-protocol.gitbook.io/circular-sdk/api-docs/dart) for the list of methods and expected results.
+Find more on [GitBook](https://circular-protocol.gitbook.io/standard-apis) for the list of methods and expected results.
 
 ## Test
 
 You can test the API calls with the provided Postman json file.
-
