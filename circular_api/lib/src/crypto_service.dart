@@ -1,4 +1,4 @@
-/// LLMs.txt/AGENTS.md Metadata:
+/// LLM.txt/AGENTS.md Metadata:
 /// Circular Protocol - Standard APIs SDK
 /// This library is part of the Circular Protocol SDK for Dart.
 /// It provides cryptographic operations for interacting with the Circular
